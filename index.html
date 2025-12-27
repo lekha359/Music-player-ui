@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MelodyMix Player</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <div class="logo">MelodyMix</div>
+    <div class="menu-item"><i class="fas fa-home"></i> Home</div>
+    <div class="menu-item"><i class="fas fa-compass"></i> Discover</div>
+    <div class="menu-item"><i class="fas fa-heart"></i> Favorites</div>
+    <div class="menu-item"><i class="fas fa-history"></i> Recent</div>
+    <div class="menu-item"><i class="fas fa-cog"></i> Settings</div>
+
+    <!-- Playlist with radio buttons for song switching -->
+    <div class="playlist">
+        <input type="radio" name="song" id="song1" checked>
+        <input type="radio" name="song" id="song2">
+        <input type="radio" name="song" id="song3">
+
+        <label class="playlist-item" for="song1">Midnight City <span>4:38</span></label>
+        <label class="playlist-item" for="song2">Blinding Lights <span>3:22</span></label>
+        <label class="playlist-item" for="song3">Levitating <span>3:23</span></label>
+    </div>
+</div>
+
+<!-- Main Player -->
+<div class="main-player">
+    <div class="now-playing">
+        <div class="album-art">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Album Art">
+        </div>
+        <div class="song-info">
+            <h2 class="song-title">Midnight City</h2>
+            <p class="song-artist">M83 - Hurry Up, We're Dreaming</p>
+        </div>
+
+        <!-- Play Toggle -->
+        <input type="checkbox" id="playToggle">
+        <div class="controls">
+            <label for="playToggle"><i class="fas fa-backward"></i></label>
+            <label for="playToggle" class="play-btn">
+                <i class="fas fa-play"></i>
+                <i class="fas fa-pause"></i>
+            </label>
+            <label for="playToggle"><i class="fas fa-forward"></i></label>
+        </div>
+
+        <!-- Extra Music Controls -->
+        <div class="extra-controls">
+            <button class="volume"><i class="fas fa-volume-high"></i></button>
+            <button class="shuffle"><i class="fas fa-random"></i></button>
+            <button class="repeat"><i class="fas fa-redo"></i></button>
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-container">
+            <div class="progress"></div>
+        </div>
+        <div class="time">
+            <span>0:00</span>
+            <span>4:38</span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
